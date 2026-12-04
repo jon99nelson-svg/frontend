@@ -63,7 +63,7 @@ A `LitElement` with a message list and a text input that runs an Assist pipeline
 **Behaviour** `[review]`
 
 - `behaviour.1` Enter sends the text.
-- `behaviour.2` The input gets focus after the first render.
+- `behaviour.2` The input gets focus after the first render, unless it starts listening right away.
 - `behaviour.3` It can start listening right away, and can send an initial prompt once.
 - `behaviour.4` A new pipeline starts a new conversation with a greeting.
 - `behaviour.5` The greeting is in the pipeline language when a translation for it exists, else in the interface language.

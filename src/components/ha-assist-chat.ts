@@ -203,6 +203,9 @@ export class HaAssistChat extends LitElement {
       AudioRecorder.isSupported
     ) {
       this._toggleListening();
+      // No input focus: on touch devices it opens the on-screen keyboard
+      // over a dialog that was opened to talk, not to type
+      return;
     }
     setTimeout(() => this._messageInput.focus(), 0);
   }
